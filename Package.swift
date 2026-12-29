@@ -10,6 +10,9 @@ let package = Package(
         .library(name: "ZZZEnigmaCore", targets: ["ZZZEnigmaCore"]),
         .executable(name: "ZZZEnigmaRouter", targets: ["ZZZEnigmaRouterApp"])
     ],
+    dependencies: [
+        .package(url: "https://github.com/sparkle-project/Sparkle.git", from: "2.7.0")
+    ],
     targets: [
         .target(
             name: "ZZZEnigmaCore",
@@ -19,7 +22,10 @@ let package = Package(
         ),
         .executableTarget(
             name: "ZZZEnigmaRouterApp",
-            dependencies: ["ZZZEnigmaCore"],
+            dependencies: [
+                "ZZZEnigmaCore",
+                .product(name: "Sparkle", package: "Sparkle")
+            ],
             linkerSettings: [
                 .linkedFramework("AppKit"),
                 .linkedFramework("ScreenCaptureKit"),

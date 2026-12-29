@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleExecutable</key>
+    <string>ZZZEnigmaRouter</string>
+    <key>CFBundleIconFile</key>
+    <string>ZZZEnigmaRouter</string>
+    <key>CFBundleIdentifier</key>
+    <string>dev.gridness.zzz-enigma-router</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>ZZZ Enigma Router</string>
+    <key>CFBundleDisplayName</key>
+    <string>ZZZ Enigma Router</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.0.0</string><!-- x-release-please-version -->
+    <key>CFBundleVersion</key>
+    <string>0.0.0</string><!-- x-release-please-version -->
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSHumanReadableCopyright</key>
+    <string>Copyright © 2026 gridness. Licensed under KPLNC-1.0.</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>ZZZ Enigma Router captures the Zenless Zone Zero window locally to detect when the Enigma of the Labyrinth map is open and align Boss &amp; Elite overlays.</string>
+    <key>SUFeedURL</key>
+    <string>https://github.com/gridness/zzz-enigma-router/releases/latest/download/appcast.xml</string>
+    <key>SUPublicEDKey</key>
+    <string>JRnmJe/oJ9kyei95acYtHz8/8nCBzCV6MrduPVSVwf8=</string>
+    <key>SUEnableAutomaticChecks</key>
+    <true/>
+    <key>SUAllowsAutomaticUpdates</key>
+    <true/>
+</dict>
+</plist>

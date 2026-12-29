@@ -4,6 +4,7 @@ import ZZZEnigmaCore
 
 struct MenuBarPopoverView: View {
     @ObservedObject var state: AppState
+    @ObservedObject var updater: UpdaterController
     @Environment(\.colorScheme) private var colorScheme
     let onForceRealign: () -> Void
     let onOpenScreenshotPreview: () -> Void
@@ -128,6 +129,9 @@ struct MenuBarPopoverView: View {
                     switchRow("Draw Route Ribbon", shortcut: nil, isOn: $state.showRouteLine)
                     switchRow("Anchor Route to Player", shortcut: nil, isOn: $state.anchorRouteToPlayer)
                     switchRow("Floor & Modifier Tags", shortcut: nil, isOn: $state.showBadges)
+                    if updater.isAvailable {
+                        switchRow("Automatic App Updates", shortcut: nil, isOn: $updater.automaticallyChecksForUpdates)
+                    }
 
                     HStack(spacing: 8) {
                         Text("Overlay Opacity")
@@ -201,10 +205,21 @@ struct MenuBarPopoverView: View {
             Divider()
 
             HStack {
-                Text("Maps: @KELZERO · knowaboo.com")
+                Text("v\(AppVersion.current) · @KELZERO · knowaboo.com")
                     .font(.caption2)
+                    .monospacedDigit()
                     .foregroundStyle(.secondary)
                 Spacer()
+                if updater.isAvailable {
+                    Button("Updates…") {
+                        updater.checkForUpdates()
+                    }
+                    .buttonStyle(.plain)
+                    .font(.caption.weight(.medium))
+                    .foregroundStyle(updater.canCheckForUpdates ? EnigmaTheme.routeAccent : .secondary)
+                    .disabled(!updater.canCheckForUpdates)
+                    .padding(.trailing, 8)
+                }
                 Button("Quit", action: onQuit)
                     .buttonStyle(.plain)
                     .font(.caption.weight(.medium))

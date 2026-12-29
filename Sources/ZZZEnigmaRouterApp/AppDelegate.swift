@@ -7,6 +7,7 @@ import ZZZEnigmaCore
 @MainActor
 final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
     private let state = AppState()
+    private let updater = UpdaterController()
     private var statusItem: NSStatusItem?
     private let popover = NSPopover()
     private var alignedPanel: AlignedOverlayPanel?
@@ -23,6 +24,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         setupOverlayPanels()
         setupBindings()
         setupHotkeys()
+        updater.start()
 
         tracker = WindowTracker(state: state)
         tracker?.start()
@@ -53,6 +55,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         let hostingController = NSHostingController(
             rootView: MenuBarPopoverView(
                 state: state,
+                updater: updater,
                 onForceRealign: { [weak self] in self?.tracker?.requestRealign() },
                 onOpenScreenshotPreview: { [weak self] in self?.openScreenshotPreview() },
                 onQuit: { NSApp.terminate(nil) }

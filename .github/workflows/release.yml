@@ -1,0 +1,240 @@
+name: Release
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version without leading v (e.g. 1.0.0)"
+        required: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  release-please:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      release_created: ${{ steps.release.outputs.release_created }}
+      version: ${{ steps.release.outputs.version }}
+      tag_name: ${{ steps.release.outputs.tag_name }}
+    steps:
+      - uses: googleapis/release-please-action@v4
+        id: release
+        with:
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+  build-and-publish:
+    needs: release-please
+    if: >-
+      always() &&
+      (
+        (github.event_name == 'push' && needs.release-please.outputs.release_created == 'true') ||
+        github.event_name == 'workflow_dispatch'
+      )
+    runs-on: macos-26
+    timeout-minutes: 25
+    outputs:
+      version: ${{ steps.meta.outputs.version }}
+      sha256: ${{ steps.publish.outputs.sha256 }}
+    steps:
+      - name: Resolve release metadata
+        id: meta
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            VERSION="${{ github.event.inputs.version }}"
+            TAG="v${VERSION}"
+          else
+            VERSION="${{ needs.release-please.outputs.version }}"
+            TAG="${{ needs.release-please.outputs.tag_name }}"
+          fi
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event_name == 'push' && steps.meta.outputs.tag || github.ref }}
+
+      - name: Verify repo version matches release
+        run: |
+          EXPECTED="${{ steps.meta.outputs.version }}"
+          PLIST_VER="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' Resources/Info.plist)"
+          PLIST_BUILD="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' Resources/Info.plist)"
+          if [[ "${PLIST_VER}" != "${EXPECTED}" || "${PLIST_BUILD}" != "${EXPECTED}" ]]; then
+            echo "Resources/Info.plist (${PLIST_VER} / ${PLIST_BUILD}) does not match release (${EXPECTED})." >&2
+            exit 1
+          fi
+
+      - name: Get Swift version
+        id: swift-version
+        run: echo "hash=$(swift --version | shasum -a 256 | awk '{print $1}' | cut -c1-12)" >> "$GITHUB_OUTPUT"
+
+      - name: Cache SwiftPM build
+        uses: actions/cache@v5
+        with:
+          path: |
+            .build
+            ~/Library/Caches/org.swift.swiftpm/manifests
+          key: swiftpm-v2-${{ runner.os }}-${{ runner.arch }}-${{ steps.swift-version.outputs.hash }}-release-${{ hashFiles('Package.swift', 'Package.resolved') }}-${{ hashFiles('Sources/**', 'Tests/**') }}
+          restore-keys: |
+            swiftpm-v2-${{ runner.os }}-${{ runner.arch }}-${{ steps.swift-version.outputs.hash }}-release-${{ hashFiles('Package.swift', 'Package.resolved') }}-
+            swiftpm-v2-${{ runner.os }}-${{ runner.arch }}-${{ steps.swift-version.outputs.hash }}-debug-${{ hashFiles('Package.swift', 'Package.resolved') }}-
+
+      - name: Cache Sparkle CLI tools
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/sparkle-tools-2.11.0
+          key: sparkle-tools-2.11.0-${{ runner.os }}-${{ runner.arch }}
+
+      - name: Restore unchanged source mtimes
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+
+          meta_path = Path(".build/.source-mtimes.json")
+          if not meta_path.is_file():
+              raise SystemExit(0)
+
+          saved = json.loads(meta_path.read_text(encoding="utf-8"))
+          restored = 0
+          for rel, entry in saved.items():
+              p = Path(rel)
+              if p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest() == entry["sha256"]:
+                  mtime_ns = int(entry["mtime_ns"])
+                  os.utime(p, ns=(mtime_ns, mtime_ns))
+                  restored += 1
+          print(f"Restored mtimes for {restored}/{len(saved)} unchanged files.")
+          PY
+
+      - name: Run Swift tests (release)
+        run: swift test -c release --arch arm64 --disable-index-store
+
+      - name: Build and verify ZZZEnigmaRouter.app
+        run: |
+          chmod +x scripts/build_app.sh scripts/package-dmg.sh
+          ./scripts/build_app.sh dist
+          APP="dist/ZZZEnigmaRouter.app"
+          BIN="${APP}/Contents/MacOS/ZZZEnigmaRouter"
+          EXPECTED="${{ steps.meta.outputs.version }}"
+
+          codesign --verify --deep --strict "${APP}"
+          test -d "${APP}/Contents/Frameworks/Sparkle.framework"
+          test -f "${APP}/Contents/Resources/ZZZEnigmaRouter.icns"
+          test -f "${APP}/Contents/Resources/enigma-points.json"
+
+          ACTUAL="$("${BIN}" --version)"
+          if [[ "${ACTUAL}" != "${EXPECTED}" ]]; then
+            echo "App version (${ACTUAL}) does not match expected (${EXPECTED})." >&2
+            exit 1
+          fi
+
+      - name: Package DMG
+        run: ./scripts/package-dmg.sh dist/ZZZEnigmaRouter.app dist
+
+      - name: Sign DMG with Sparkle EdDSA and generate appcast.xml
+        env:
+          SPARKLE_PRIVATE_KEY: ${{ secrets.SPARKLE_PRIVATE_KEY }}
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          if [[ -z "${SPARKLE_PRIVATE_KEY}" ]]; then
+            echo "::error::Missing SPARKLE_PRIVATE_KEY secret for Sparkle EdDSA signing."
+            exit 1
+          fi
+
+          DMG_NAME="ZZZEnigmaRouter_${VERSION}_arm64.dmg"
+          DMG_PATH="dist/${DMG_NAME}"
+          TOOLS_DIR="${HOME}/.cache/sparkle-tools-2.11.0"
+          SIGN_BIN="${TOOLS_DIR}/bin/sign_update"
+
+          if [[ ! -x "${SIGN_BIN}" ]]; then
+            mkdir -p "${TOOLS_DIR}"
+            TMP_TAR="$(mktemp)"
+            curl -sL "https://github.com/sparkle-project/Sparkle/releases/download/2.11.0/Sparkle-2.11.0.tar.xz" -o "${TMP_TAR}"
+            tar -xf "${TMP_TAR}" -C "${TOOLS_DIR}" bin/sign_update
+            rm -f "${TMP_TAR}"
+          fi
+
+          SIGN_OUT="$(printf '%s' "${SPARKLE_PRIVATE_KEY}" | "${SIGN_BIN}" --ed-key-file - "${DMG_PATH}")"
+          ED_SIG="$(echo "${SIGN_OUT}" | sed -n 's/.*sparkle:edSignature="\([^"]*\)".*/\1/p')"
+          LENGTH="$(echo "${SIGN_OUT}" | sed -n 's/.*length="\([0-9]*\)".*/\1/p')"
+
+          if [[ -z "${ED_SIG}" || -z "${LENGTH}" ]]; then
+            echo "Failed to parse Sparkle signature output: ${SIGN_OUT}" >&2
+            exit 1
+          fi
+
+          python3 scripts/generate_appcast.py \
+            --version "${VERSION}" \
+            --dmg-name "${DMG_NAME}" \
+            --ed-signature "${ED_SIG}" \
+            --length "${LENGTH}" \
+            --repo "${{ github.repository }}" \
+            --output dist/appcast.xml
+
+      - name: Publish GitHub Release assets
+        id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.meta.outputs.tag }}
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          DMG_NAME="ZZZEnigmaRouter_${VERSION}_arm64.dmg"
+          DMG="dist/${DMG_NAME}"
+          SHA="${DMG}.sha256"
+          APPCAST="dist/appcast.xml"
+
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" "${DMG}" "${SHA}" "${APPCAST}" --clobber
+          else
+            gh release create "${TAG}" "${DMG}" "${SHA}" "${APPCAST}" \
+              --title "ZZZ Enigma Router ${TAG}" \
+              --generate-notes
+          fi
+
+          SHA256="$(awk '{print $1}' "${SHA}")"
+          if [[ ! "${SHA256}" =~ ^[0-9a-f]{64}$ ]]; then
+            echo "Invalid SHA256: ${SHA256}" >&2
+            exit 1
+          fi
+          echo "sha256=${SHA256}" >> "$GITHUB_OUTPUT"
+
+      - name: Save source mtimes for incremental cache
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+
+          paths = [Path(n) for n in ("Package.swift", "Package.resolved") if Path(n).is_file()]
+          for root in ("Sources", "Tests", "data"):
+              if Path(root).is_dir():
+                  paths.extend(sorted(p for p in Path(root).rglob("*") if p.is_file()))
+          data = {
+              p.as_posix(): {
+                  "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
+                  "mtime_ns": p.stat().st_mtime_ns,
+              }
+              for p in paths
+          }
+          meta = Path(".build/.source-mtimes.json")
+          meta.parent.mkdir(parents=True, exist_ok=True)
+          meta.write_text(json.dumps(data, sort_keys=True), encoding="utf-8")
+          PY
+
+  update-cask:
+    needs: build-and-publish
+    if: always() && needs.build-and-publish.result == 'success'
+    uses: gridness/homebrew-oosama/.github/workflows/bump.yml@main
+    with:
+      file: Casks/zzz-enigma-router.rb
+      version: ${{ needs.build-and-publish.outputs.version }}
+      sha256: ${{ needs.build-and-publish.outputs.sha256 }}
+    secrets:
+      token: ${{ secrets.HOMEBREW_TAP_TOKEN }}

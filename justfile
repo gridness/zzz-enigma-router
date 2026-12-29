@@ -7,24 +7,22 @@ default:
 sync:
     python3 scripts/sync_data.py
 
-# Build release binary and package into build/ZZZEnigmaRouter.app
+# Build release binary with Sparkle + icon into dist/ZZZEnigmaRouter.app
 build:
-    bash scripts/build_app.sh
+    bash scripts/build_app.sh dist
 
-# Build and launch the menu-bar overlay app
+# Package dist/ZZZEnigmaRouter_<version>_arm64.dmg and .sha256
+dmg: build
+    bash scripts/package-dmg.sh dist/ZZZEnigmaRouter.app dist
+
+# Build and launch the menu-bar overlay app from dist/
 run: build
-    open build/ZZZEnigmaRouter.app
-
-# Install ZZZEnigmaRouter.app into /Applications
-install: build
-    rm -rf /Applications/ZZZEnigmaRouter.app
-    cp -R build/ZZZEnigmaRouter.app /Applications/ZZZEnigmaRouter.app
-    @echo "Installed to /Applications/ZZZEnigmaRouter.app"
+    open dist/ZZZEnigmaRouter.app
 
 # Run unit tests (core parsing, routing, OCR detection, alignment)
 test:
-    swift test
+    swift test --disable-index-store
 
 # Clean build outputs
 clean:
-    rm -rf .build build
+    rm -rf .build build dist

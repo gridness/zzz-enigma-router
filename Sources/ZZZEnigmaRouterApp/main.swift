@@ -4,7 +4,10 @@ import ZZZEnigmaCore
 
 MainActor.assumeIsolated {
     let args = CommandLine.arguments
-    if args.count >= 4 && args[1] == "--render-preview" {
+    if args.count >= 2 && (args[1] == "--version" || args[1] == "-v") {
+        print(AppVersion.current)
+        exit(0)
+    } else if args.count >= 4 && args[1] == "--render-preview" {
         let inputURL = URL(fileURLWithPath: args[2])
         let outDir = URL(fileURLWithPath: args[3])
         let app = NSApplication.shared
@@ -96,6 +99,7 @@ MainActor.assumeIsolated {
                 state.isMapOpen = true
                 state.gameWindowTitle = "Zenless Zone Zero"
 
+                let dummyUpdater = UpdaterController()
                 await captureLiveWindow(
                     size: CGSize(width: 368, height: 530),
                     appearance: .aqua,
@@ -106,6 +110,7 @@ MainActor.assumeIsolated {
                         Color(nsColor: .windowBackgroundColor)
                         MenuBarPopoverView(
                             state: state,
+                            updater: dummyUpdater,
                             onForceRealign: {},
                             onOpenScreenshotPreview: {},
                             onQuit: {}
@@ -125,6 +130,7 @@ MainActor.assumeIsolated {
                         Color(nsColor: .windowBackgroundColor)
                         MenuBarPopoverView(
                             state: state,
+                            updater: dummyUpdater,
                             onForceRealign: {},
                             onOpenScreenshotPreview: {},
                             onQuit: {}

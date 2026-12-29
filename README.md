@@ -10,13 +10,20 @@ Built with first-party macOS 26+ Liquid Glass (`NSGlassEffectView`, SwiftUI `.gl
 - **Docked Companion HUD:** floating minimap + clickable Boss/Elite route checklist with live viewport box, detected player ping, and run progress tracking.
 - **GitHub-backed POI Data:** ships with bundled Boss & Elite coordinates (`data/enigma-points.json`) and refreshes automatically from this repository's `main` branch. Reference map images are cached locally in `~/Library/Caches/ZZZEnigmaRouter/maps/`.
 
-## Build & Run
+## Install (Homebrew)
+```bash
+brew install --cask gridness/oosama/zzz-enigma-router
+xattr -dr com.apple.quarantine /Applications/ZZZEnigmaRouter.app
+```
+Includes **Sparkle 2** automatic updates from GitHub Releases (`appcast.xml`).
+
+## Build from Source
 Requires macOS 14+ (Apple Silicon recommended) and Xcode Command Line Tools (`swift`).
 
 ```bash
-just build      # builds release binary -> build/ZZZEnigmaRouter.app
-just run        # builds and opens ZZZEnigmaRouter.app
-just install    # installs to /Applications/ZZZEnigmaRouter.app
+just build      # builds release app with Sparkle & icon -> dist/ZZZEnigmaRouter.app
+just dmg        # packages dist/ZZZEnigmaRouter_<version>_arm64.dmg + .sha256
+just run        # builds and opens dist/ZZZEnigmaRouter.app
 just test       # runs ZZZEnigmaCore unit tests
 just sync       # refreshes data/enigma-points.json from knowaboo.com
 ```
