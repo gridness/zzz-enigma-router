@@ -16,7 +16,7 @@
   ],
   "packages": {
     ".": {
-      "package-name": "ZZZ Enigma Router",
+      "package-name": "zzz-enigma-router",
       "changelog-path": "CHANGELOG.md",
       "extra-files": [
         { "type": "generic", "path": "Sources/ZZZEnigmaCore/AppVersion.swift" },
