@@ -1,0 +1,829 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-29T06:57:31Z",
+  "source": {
+    "name": "Knowaboo ZZZ Interactive Map / @KELZERO",
+    "url": "https://knowaboo.com/map/",
+    "author": "@KELZERO",
+    "album": "https://imgur.com/a/cTlwhvc"
+  },
+  "maps": [
+    {
+      "slug": "janus",
+      "name": "Janus Illusion",
+      "imageURL": "https://knowaboo.com/map/janus.webp",
+      "width": 1616,
+      "height": 1629,
+      "version": "V11",
+      "ocrKeywords": [
+        "dove",
+        "construction",
+        "six dusk",
+        "dusk street",
+        "lumina"
+      ],
+      "zones": [
+        {
+          "id": "main",
+          "name": "Janus Illusion",
+          "minX": 0,
+          "maxX": 1616
+        }
+      ],
+      "points": [
+        {
+          "id": 127,
+          "x": 495.0,
+          "y": 1286.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 128,
+          "x": 800.0,
+          "y": 1533.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 129,
+          "x": 552.0,
+          "y": 808.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 130,
+          "x": 952.0,
+          "y": 484.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 131,
+          "x": 1251.0,
+          "y": 562.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 132,
+          "x": 1506.0,
+          "y": 399.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 133,
+          "x": 1259.0,
+          "y": 247.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": "down",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 134,
+          "x": 1131.0,
+          "y": 166.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 135,
+          "x": 867.0,
+          "y": 1286.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 136,
+          "x": 656.0,
+          "y": 1396.0,
+          "category": "boss",
+          "floor": "3",
+          "modifier": "down",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 137,
+          "x": 1076.0,
+          "y": 436.0,
+          "category": "boss-cacophony",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 138,
+          "x": 910.0,
+          "y": 1442.0,
+          "category": "boss-cacophony",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 139,
+          "x": 1009.5,
+          "y": 113.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 140,
+          "x": 1382.5,
+          "y": 214.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 141,
+          "x": 822.5,
+          "y": 526.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 142,
+          "x": 707.0,
+          "y": 511.0,
+          "category": "elite",
+          "floor": "1",
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 143,
+          "x": 679.5,
+          "y": 672.0,
+          "category": "elite",
+          "floor": "1",
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 144,
+          "x": 727.5,
+          "y": 1235.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 145,
+          "x": 645.5,
+          "y": 671.0,
+          "category": "elite",
+          "floor": "1",
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 146,
+          "x": 1207.5,
+          "y": 446.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 147,
+          "x": 1161.5,
+          "y": 533.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 148,
+          "x": 649.5,
+          "y": 531.0,
+          "category": "elite",
+          "floor": "3",
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 149,
+          "x": 1390.5,
+          "y": 353.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 151,
+          "x": 1077.5,
+          "y": 518.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 152,
+          "x": 534.5,
+          "y": 1213.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 153,
+          "x": 1022.5,
+          "y": 481.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 276,
+          "x": 696.0,
+          "y": 516.0,
+          "category": "elite",
+          "floor": "2",
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 154,
+          "x": 643.5,
+          "y": 1371.0,
+          "category": "elite-cacophony",
+          "floor": "2",
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        }
+      ]
+    },
+    {
+      "slug": "suburbs",
+      "name": "Suburbs Illusion",
+      "imageURL": "https://knowaboo.com/map/suburbs.webp",
+      "width": 1805,
+      "height": 1426,
+      "version": "V9",
+      "ocrKeywords": [
+        "windworn",
+        "highway",
+        "bunless",
+        "fantasy beach",
+        "bahamut",
+        "warehouse"
+      ],
+      "zones": [
+        {
+          "id": "main",
+          "name": "Suburbs Illusion",
+          "minX": 0,
+          "maxX": 1805
+        }
+      ],
+      "points": [
+        {
+          "id": 239,
+          "x": 380.0,
+          "y": 468.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 240,
+          "x": 669.0,
+          "y": 751.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 242,
+          "x": 1211.0,
+          "y": 1026.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 243,
+          "x": 714.0,
+          "y": 1333.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 244,
+          "x": 1468.0,
+          "y": 1037.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 245,
+          "x": 1491.0,
+          "y": 303.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 246,
+          "x": 483.0,
+          "y": 908.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 247,
+          "x": 528.0,
+          "y": 675.0,
+          "category": "boss-cacophony",
+          "floor": null,
+          "modifier": "down",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 248,
+          "x": 1178.0,
+          "y": 289.0,
+          "category": "boss-cacophony",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 249,
+          "x": 1559.5,
+          "y": 477.5,
+          "category": "boss-cacophony",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 250,
+          "x": 931.5,
+          "y": 1004.5,
+          "category": "boss-cacophony",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 241,
+          "x": 910.5,
+          "y": 500.0,
+          "category": "boss-special",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 252,
+          "x": 217.5,
+          "y": 771.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 253,
+          "x": 452.5,
+          "y": 798.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 254,
+          "x": 658.5,
+          "y": 1001.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 255,
+          "x": 987.5,
+          "y": 1140.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 256,
+          "x": 1256.5,
+          "y": 510.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 311,
+          "x": 1227.5,
+          "y": 409.0,
+          "category": "elite-cacophony",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        },
+        {
+          "id": 312,
+          "x": 292.5,
+          "y": 670.0,
+          "category": "elite-cacophony",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "main"
+        }
+      ]
+    },
+    {
+      "slug": "darkwater",
+      "name": "Darkwater Research Center",
+      "imageURL": "https://knowaboo.com/map/darkwater.webp",
+      "width": 2658,
+      "height": 1676,
+      "version": "V2.1",
+      "ocrKeywords": [
+        "laboratory",
+        "energy module",
+        "soul shrine",
+        "darkwater"
+      ],
+      "zones": [
+        {
+          "id": "energy-module",
+          "name": "Lower-Level Energy Module",
+          "minX": 0,
+          "maxX": 840
+        },
+        {
+          "id": "laboratory",
+          "name": "Mid-Level Laboratory",
+          "minX": 840,
+          "maxX": 1850
+        },
+        {
+          "id": "soul-shrine",
+          "name": "Top-Level Soul Shrine",
+          "minX": 1850,
+          "maxX": 2658
+        }
+      ],
+      "points": [
+        {
+          "id": 588,
+          "x": 522.0,
+          "y": 597.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": "down",
+          "conditional": false,
+          "zone": "energy-module"
+        },
+        {
+          "id": 589,
+          "x": 517.0,
+          "y": 444.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": "down",
+          "conditional": false,
+          "zone": "energy-module"
+        },
+        {
+          "id": 590,
+          "x": 542.0,
+          "y": 1043.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "energy-module"
+        },
+        {
+          "id": 602,
+          "x": 612.5,
+          "y": 719.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "energy-module"
+        },
+        {
+          "id": 603,
+          "x": 704.5,
+          "y": 726.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "energy-module"
+        },
+        {
+          "id": 604,
+          "x": 142.5,
+          "y": 1038.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "energy-module"
+        },
+        {
+          "id": 605,
+          "x": 359.5,
+          "y": 1336.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "energy-module"
+        },
+        {
+          "id": 591,
+          "x": 1604.0,
+          "y": 1071.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": "down",
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 592,
+          "x": 1592.0,
+          "y": 796.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": "down",
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 594,
+          "x": 1393.0,
+          "y": 688.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 595,
+          "x": 1188.0,
+          "y": 736.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": "down",
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 596,
+          "x": 1178.0,
+          "y": 639.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 597,
+          "x": 1161.0,
+          "y": 403.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 598,
+          "x": 1110.0,
+          "y": 736.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": "down",
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 599,
+          "x": 1332.0,
+          "y": 1130.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 600,
+          "x": 1139.0,
+          "y": 163.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 601,
+          "x": 1626.0,
+          "y": 702.0,
+          "category": "boss",
+          "floor": "-1",
+          "modifier": "down",
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 606,
+          "x": 1134.5,
+          "y": 974.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": "up",
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 607,
+          "x": 953.5,
+          "y": 1196.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 608,
+          "x": 1435.5,
+          "y": 781.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 609,
+          "x": 1479.5,
+          "y": 695.0,
+          "category": "elite",
+          "floor": "-1",
+          "modifier": "up",
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 610,
+          "x": 1606.5,
+          "y": 876.0,
+          "category": "elite",
+          "floor": "-1",
+          "modifier": null,
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 611,
+          "x": 1712.5,
+          "y": 806.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 612,
+          "x": 1399.5,
+          "y": 1201.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 613,
+          "x": 1222.5,
+          "y": 1090.0,
+          "category": "elite",
+          "floor": null,
+          "modifier": null,
+          "conditional": false,
+          "zone": "laboratory"
+        },
+        {
+          "id": 593,
+          "x": 2291.0,
+          "y": 643.0,
+          "category": "boss",
+          "floor": null,
+          "modifier": "down",
+          "conditional": false,
+          "zone": "soul-shrine"
+        }
+      ]
+    }
+  ]
+}

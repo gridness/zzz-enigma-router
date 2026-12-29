@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T07:28:00Z",
+  "title": "Design System: ZZZ Enigma Router",
+  "extensions": {
+    "colorMeta": {
+      "route-accent": {
+        "role": "primary",
+        "displayName": "Route Accent",
+        "canonical": "Color.accentColor / NSColor.controlAccentColor (Light #007aff, Dark #007aff)",
+        "tonalRamp": [
+          "#0b2240",
+          "#0e3a73",
+          "#0c56b3",
+          "#007aff",
+          "#3b99ff",
+          "#7abaff",
+          "#b8daff",
+          "#e6f2ff"
+        ]
+      },
+      "boss-crimson": {
+        "role": "secondary",
+        "displayName": "Boss Crimson",
+        "canonical": "NSColor.systemRed (Light #ff383c, Dark #ff4245)",
+        "tonalRamp": [
+          "#3d1012",
+          "#75171b",
+          "#bd2327",
+          "#ff383c",
+          "#ff6669",
+          "#ff999b",
+          "#ffccd0",
+          "#ffecee"
+        ]
+      },
+      "cacophony-cyan": {
+        "role": "secondary",
+        "displayName": "Cacophony Cyan",
+        "canonical": "NSColor.systemCyan (Light #00c0e8, Dark #3cd3fe)",
+        "tonalRamp": [
+          "#092730",
+          "#0d4a5c",
+          "#0a7d99",
+          "#00c0e8",
+          "#3cd3fe",
+          "#7de3ff",
+          "#bcefff",
+          "#e8f9ff"
+        ]
+      },
+      "special-slate": {
+        "role": "secondary",
+        "displayName": "Special Slate",
+        "canonical": "Color(red: 0.36, green: 0.42, blue: 0.51) (fixed sRGB #5c6b82 Light & Dark)",
+        "tonalRamp": [
+          "#1a1f26",
+          "#2c3440",
+          "#424e5f",
+          "#5c6b82",
+          "#7a899f",
+          "#9da9bc",
+          "#c6cedb",
+          "#eaedf2"
+        ]
+      },
+      "elite-amber": {
+        "role": "secondary",
+        "displayName": "Elite Amber",
+        "canonical": "NSColor.systemOrange (Light #ff8d28, Dark #ff9230)",
+        "tonalRamp": [
+          "#3b200a",
+          "#6e3b0f",
+          "#b55e14",
+          "#ff8d28",
+          "#ffa554",
+          "#ffc28a",
+          "#ffdfc2",
+          "#fff3e8"
+        ]
+      },
+      "cacophony-teal": {
+        "role": "secondary",
+        "displayName": "Cacophony Teal",
+        "canonical": "NSColor.systemTeal (Light #00c3d0, Dark #00d2e0)",
+        "tonalRamp": [
+          "#09282b",
+          "#0e4d54",
+          "#0c828c",
+          "#00c3d0",
+          "#38d4df",
+          "#7de4ec",
+          "#bdf2f6",
+          "#e9fafb"
+        ]
+      },
+      "cleared-green": {
+        "role": "tertiary",
+        "displayName": "Cleared Green",
+        "canonical": "NSColor.systemGreen (Light #34c759, Dark #30d158)",
+        "tonalRamp": [
+          "#0e2b15",
+          "#185226",
+          "#238a3c",
+          "#34c759",
+          "#5cd67a",
+          "#92e4a5",
+          "#c7f2d0",
+          "#ecfaef"
+        ]
+      },
+      "player-amber": {
+        "role": "tertiary",
+        "displayName": "Player Amber",
+        "canonical": "EnigmaTheme.player / NSColor.systemOrange (Light #ff8d28, Dark #ff9230)",
+        "tonalRamp": [
+          "#3b200a",
+          "#6e3b0f",
+          "#b55e14",
+          "#ff8d28",
+          "#ffa554",
+          "#ffc28a",
+          "#ffdfc2",
+          "#fff3e8"
+        ]
+      },
+      "destructive-red": {
+        "role": "tertiary",
+        "displayName": "Destructive Red",
+        "canonical": "EnigmaTheme.destructive / NSColor.systemRed (Light #ff383c, Dark #ff4245)",
+        "tonalRamp": [
+          "#3d1012",
+          "#75171b",
+          "#bd2327",
+          "#ff383c",
+          "#ff6669",
+          "#ff999b",
+          "#ffccd0",
+          "#ffecee"
+        ]
+      },
+      "floor-energy-blue": {
+        "role": "tertiary",
+        "displayName": "Floor Energy Blue",
+        "canonical": "EnigmaTheme.floorZoneColor(index: 0) / NSColor.systemBlue (Light #0088ff, Dark #0091ff)",
+        "tonalRamp": [
+          "#0a233d",
+          "#0e4175",
+          "#0c62bd",
+          "#0088ff",
+          "#3da3ff",
+          "#7dc1ff",
+          "#bddfff",
+          "#e8f4ff"
+        ]
+      },
+      "floor-lab-teal": {
+        "role": "tertiary",
+        "displayName": "Floor Lab Teal",
+        "canonical": "EnigmaTheme.floorZoneColor(index: 1) / NSColor.systemTeal (Light #00c3d0, Dark #00d2e0)",
+        "tonalRamp": [
+          "#09282b",
+          "#0e4d54",
+          "#0c828c",
+          "#00c3d0",
+          "#38d4df",
+          "#7de4ec",
+          "#bdf2f6",
+          "#e9fafb"
+        ]
+      },
+      "floor-shrine-indigo": {
+        "role": "tertiary",
+        "displayName": "Floor Shrine Indigo",
+        "canonical": "EnigmaTheme.floorZoneColor(index: 2) / NSColor.systemIndigo (Light #6155f5, Dark #6d7cff)",
+        "tonalRamp": [
+          "#1d1947",
+          "#322b80",
+          "#493fc2",
+          "#6155f5",
+          "#847bf8",
+          "#aba4fa",
+          "#d3cffc",
+          "#f0efff"
+        ]
+      },
+      "pin-casing-white": {
+        "role": "neutral",
+        "displayName": "Pin Casing White",
+        "canonical": "Color.white (#ffffff)",
+        "tonalRamp": [
+          "#262626",
+          "#454545",
+          "#696969",
+          "#8f8f8f",
+          "#b5b5b5",
+          "#d4d4d4",
+          "#ededed",
+          "#ffffff"
+        ]
+      },
+      "tag-surface-white": {
+        "role": "neutral",
+        "displayName": "Tag Surface White",
+        "canonical": "Color.white.opacity(0.94)",
+        "tonalRamp": [
+          "#242629",
+          "#42454a",
+          "#666a70",
+          "#8b9096",
+          "#b1b6bd",
+          "#d2d6dc",
+          "#eceef0",
+          "#f8f9fa"
+        ]
+      },
+      "tag-ink": {
+        "role": "neutral",
+        "displayName": "Tag Ink",
+        "canonical": "Color(red: 0.08, green: 0.09, blue: 0.11) (#14171c)",
+        "tonalRamp": [
+          "#14171c",
+          "#262b33",
+          "#3e4552",
+          "#5c6473",
+          "#7d8594",
+          "#a3aab5",
+          "#cdd1d8",
+          "#eff1f3"
+        ]
+      },
+      "lock-scrim-dark": {
+        "role": "neutral",
+        "displayName": "Lock Scrim Dark",
+        "canonical": "Color(red: 0.08, green: 0.09, blue: 0.12).opacity(0.68) + Color.black.opacity(0.56) glass tint",
+        "tonalRamp": [
+          "#14171f",
+          "#242936",
+          "#3b4254",
+          "#586073",
+          "#798194",
+          "#a1a8b8",
+          "#ccd0da",
+          "#eef0f4"
+        ]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Primary Ink",
+        "canonical": "NSColor.labelColor (Light rgba(0,0,0,0.85), Dark rgba(255,255,255,0.85))",
+        "tonalRamp": [
+          "#1f1f1f",
+          "#383838",
+          "#575757",
+          "#787878",
+          "#9c9c9c",
+          "#bfbfbf",
+          "#e0e0e0",
+          "#f5f5f5"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "NSColor.secondaryLabelColor (Light rgba(0,0,0,0.50), Dark rgba(255,255,255,0.55))",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#636363",
+          "#808080",
+          "#a3a3a3",
+          "#c4c4c4",
+          "#e3e3e3",
+          "#f5f5f5"
+        ]
+      },
+      "hairline-separator": {
+        "role": "neutral",
+        "displayName": "Hairline Separator",
+        "canonical": "NSColor.separatorColor / EnigmaTheme.hairline (Light rgba(0,0,0,0.10), Dark rgba(255,255,255,0.12))",
+        "tonalRamp": [
+          "#262626",
+          "#454545",
+          "#696969",
+          "#8c8c8c",
+          "#adadad",
+          "#cccccc",
+          "#e5e5e5",
+          "#f5f5f5"
+        ]
+      },
+      "surface-window-opaque": {
+        "role": "neutral",
+        "displayName": "Opaque Window Surface",
+        "canonical": "NSColor.windowBackgroundColor (Light #ffffff, Dark #1e1e1e)",
+        "tonalRamp": [
+          "#1e1e1e",
+          "#383838",
+          "#595959",
+          "#7d7d7d",
+          "#a3a3a3",
+          "#c7c7c7",
+          "#e6e6e6",
+          "#ffffff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "metric-numeral": {
+        "displayName": "Metric Numeral",
+        "purpose": "Large tabular Bosses / Cacophony / Elites summary tile counts in DockedHUDView."
+      },
+      "panel-title": {
+        "displayName": "Panel Title",
+        "purpose": "Single-line active map title in DockedHUDView header (minimumScaleFactor 0.8)."
+      },
+      "popover-headline": {
+        "displayName": "Popover Headline",
+        "purpose": "Native .headline utility title inside MenuBarPopoverView."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Target list row labels (Medium 500, Semibold 600 when Next) and Lock Status Pill map name."
+      },
+      "pin-numeral": {
+        "displayName": "Pin Numeral",
+        "purpose": "Rounded tabular route-order numbers on live map Boss pins (12pt) and lock pill counts (scaling to 11pt in list badges and 10.5pt on Elite pins)."
+      },
+      "tag-pill": {
+        "displayName": "Tag Pill",
+        "purpose": "On-map non-redundant metadata pills enforcing the 11pt minimum legibility floor over textured game maps."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Native macOS .caption / .caption2 metadata, subtitles, section headers, filter pills, zone legend, shortcut hints, and footer buttons."
+      }
+    },
+    "shadows": [
+      {
+        "name": "panel-window",
+        "value": "0 18px 48px rgba(0, 0, 0, 0.28)",
+        "purpose": "Native AppKit floating window elevation (DockedHUDPanel.hasShadow = true; AlignedOverlayPanel sets hasShadow = false)."
+      },
+      {
+        "name": "map-pin",
+        "value": "0 2px 3.5px rgba(0, 0, 0, 0.28)",
+        "purpose": "Soft ambient drop shadow under Boss diamonds and Elite circles over ZZZ's light-gray map canvas (scaled by pin alpha)."
+      },
+      {
+        "name": "map-tag-pill",
+        "value": "0 1px 2.5px rgba(0, 0, 0, 0.18)",
+        "purpose": "Subtle elevation lifting white non-redundant metadata pills off underlying vector routes."
+      }
+    ],
+    "motion": [
+      {
+        "name": "panel-enter",
+        "value": "160ms cubic-bezier(0, 0, 0.58, 1)",
+        "purpose": "NSAnimationContext easeOut alpha fade (0 -> 1) when the in-game Enigma map opens."
+      },
+      {
+        "name": "panel-exit",
+        "value": "140ms cubic-bezier(0.42, 0, 1, 1)",
+        "purpose": "NSAnimationContext easeIn alpha fade (1 -> 0) before orderOut when the map closes."
+      },
+      {
+        "name": "reduce-motion",
+        "value": "0ms linear",
+        "purpose": "Instant show/hide cutover honoring NSWorkspace.shared.accessibilityDisplayShouldReduceMotion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "hud-min-width",
+        "value": "312px"
+      },
+      {
+        "name": "hud-default-width",
+        "value": "348px"
+      },
+      {
+        "name": "popover-width",
+        "value": "344px"
+      },
+      {
+        "name": "preview-default-width",
+        "value": "1220px"
+      },
+      {
+        "name": "minimap-min-height",
+        "value": "165px"
+      },
+      {
+        "name": "minimap-max-height",
+        "value": "240px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Lock Status Pill",
+      "kind": "custom",
+      "refersTo": "lock-status-pill",
+      "description": "Floating click-through Liquid Glass capsule anchored top-left over the live game map showing active map, disjoint enemy counts, and Vision lock confidence.",
+      "html": "<div class=\"ds-lock-pill\" role=\"status\" aria-label=\"Janus Illusion locked 77 percent\"><span class=\"ds-lock-dot\"></span><span class=\"ds-lock-title\">Janus Illusion</span><span class=\"ds-lock-divider\" aria-hidden=\"true\"></span><span class=\"ds-lock-counts\"><span class=\"ds-lock-metric\"><svg class=\"ds-lock-ico ds-ico-boss\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M2 12.5h12v1.5H2v-1.5Zm.5-1.5L1.2 4.8l3.5 2.4L8 2.5l3.3 4.7 3.5-2.4-1.3 6.2h-11Z\"/></svg>10</span><span class=\"ds-lock-metric\"><svg class=\"ds-lock-ico ds-ico-caco\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M9.2 1.5 3.5 9h4.1l-.8 5.5L12.5 7H8.4l.8-5.5Z\"/></svg>3</span><span class=\"ds-lock-metric\"><svg class=\"ds-lock-ico ds-ico-elite\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M8.3 1.5c.8 2.4 3.4 3.5 3.4 6.7a4.2 4.2 0 0 1-8.4 0c0-1.9 1.1-3.3 2.1-4.3-.1 1.2.4 2 1.2 2.2-.2-1.7.6-3.3 1.7-4.6Z\"/></svg>15</span></span><span class=\"ds-lock-conf\">77%</span></div>",
+      "css": ".ds-lock-pill { display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px; border-radius: 9999px; background: rgba(255, 255, 255, 0.76); backdrop-filter: blur(22px) saturate(1.8); -webkit-backdrop-filter: blur(22px) saturate(1.8); border: 0.75px solid rgba(0, 0, 0, 0.10); box-shadow: 0 2px 10px rgba(0, 0, 0, 0.10); font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", sans-serif; color: rgba(0, 0, 0, 0.85); pointer-events: none; } .ds-lock-dot { width: 8px; height: 8px; border-radius: 9999px; background: #34c759; flex-shrink: 0; } .ds-lock-title { font-size: 13px; font-weight: 600; line-height: 1.2; } .ds-lock-divider { width: 1px; height: 12px; background: rgba(0, 0, 0, 0.14); } .ds-lock-counts { display: inline-flex; align-items: center; gap: 8px; font-family: \"SF Pro Rounded\", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; } .ds-lock-metric { display: inline-flex; align-items: center; gap: 3px; } .ds-lock-ico { width: 12px; height: 12px; } .ds-ico-boss { color: #ff383c; } .ds-ico-caco { color: #00c0e8; } .ds-ico-elite { color: #ff8d28; } .ds-lock-conf { font-size: 11.5px; font-weight: 500; font-variant-numeric: tabular-nums; color: rgba(0, 0, 0, 0.50); }"
+    },
+    {
+      "name": "Summary Stat Tile",
+      "kind": "card",
+      "refersTo": "stat-tile-boss",
+      "description": "Interactive semantic-tinted HUD count tile pairing a 20x20 rounded-square icon micro-badge with a 21pt SF Pro Rounded primary tabular numeral.",
+      "html": "<div class=\"ds-stat-row\"><button type=\"button\" class=\"ds-stat-tile ds-stat-boss\" aria-pressed=\"true\"><span class=\"ds-stat-top\"><span class=\"ds-stat-badge ds-badge-boss\"><svg class=\"ds-stat-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M2 12.5h12v1.5H2v-1.5Zm.5-1.5L1.2 4.8l3.5 2.4L8 2.5l3.3 4.7 3.5-2.4-1.3 6.2h-11Z\"/></svg></span><span class=\"ds-stat-count\">10</span></span><span class=\"ds-stat-label\">Bosses</span></button><button type=\"button\" class=\"ds-stat-tile ds-stat-caco\" aria-pressed=\"true\"><span class=\"ds-stat-top\"><span class=\"ds-stat-badge ds-badge-caco\"><svg class=\"ds-stat-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M9.2 1.5 3.5 9h4.1l-.8 5.5L12.5 7H8.4l.8-5.5Z\"/></svg></span><span class=\"ds-stat-count\">3</span></span><span class=\"ds-stat-label\">Cacophony</span></button><button type=\"button\" class=\"ds-stat-tile ds-stat-inactive\" aria-pressed=\"false\"><span class=\"ds-stat-top\"><span class=\"ds-stat-badge ds-badge-off\"><svg class=\"ds-stat-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M8.3 1.5c.8 2.4 3.4 3.5 3.4 6.7a4.2 4.2 0 0 1-8.4 0c0-1.9 1.1-3.3 2.1-4.3-.1 1.2.4 2 1.2 2.2-.2-1.7.6-3.3 1.7-4.6Z\"/></svg></span><span class=\"ds-stat-count\">15</span></span><span class=\"ds-stat-label\">Elites</span></button></div>",
+      "css": ".ds-stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; width: 320px; font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", sans-serif; } .ds-stat-tile { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 8px 10px; border-radius: 13px; border: 1px solid transparent; cursor: pointer; text-align: left; transition: opacity 0.14s ease, filter 0.14s ease; } .ds-stat-boss { background: rgba(255, 56, 60, 0.14); border-color: rgba(255, 56, 60, 0.30); color: rgba(0, 0, 0, 0.85); } .ds-stat-caco { background: rgba(0, 192, 232, 0.14); border-color: rgba(0, 192, 232, 0.30); color: rgba(0, 0, 0, 0.85); } .ds-stat-inactive { background: rgba(0, 0, 0, 0.05); border-color: rgba(0, 0, 0, 0.035); color: rgba(0, 0, 0, 0.50); opacity: 0.58; } .ds-stat-tile:hover { filter: brightness(0.97); } .ds-stat-tile:focus-visible { outline: 2px solid #007aff; outline-offset: 2px; } .ds-stat-tile:active { transform: scale(0.98); } .ds-stat-top { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 4px; } .ds-stat-badge { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 6px; color: #ffffff; flex-shrink: 0; } .ds-badge-boss { background: #ff383c; } .ds-badge-caco { background: #00c0e8; } .ds-badge-off { background: rgba(0, 0, 0, 0.16); color: rgba(0, 0, 0, 0.50); } .ds-stat-ico { width: 11px; height: 11px; } .ds-stat-count { font-family: \"SF Pro Rounded\", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 21px; font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; } .ds-stat-label { font-size: 10px; font-weight: 500; line-height: 1.3; white-space: nowrap; }"
+    },
+    {
+      "name": "Bosses Only Toggle Pill",
+      "kind": "button",
+      "refersTo": "toggle-pill",
+      "description": "Compact HUD header capsule switching between Bosses & Elites and Bosses Only without glass-on-glass nesting.",
+      "html": "<div class=\"ds-toggle-group\"><button type=\"button\" class=\"ds-toggle-pill\" aria-pressed=\"false\"><svg class=\"ds-toggle-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M2 12.5h12v1.5H2v-1.5Zm.5-1.5L1.2 4.8l3.5 2.4L8 2.5l3.3 4.7 3.5-2.4-1.3 6.2h-11Z\"/></svg><span>Bosses</span></button><button type=\"button\" class=\"ds-toggle-pill ds-toggle-pill-active\" aria-pressed=\"true\"><svg class=\"ds-toggle-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M2 12.5h12v1.5H2v-1.5Zm.5-1.5L1.2 4.8l3.5 2.4L8 2.5l3.3 4.7 3.5-2.4-1.3 6.2h-11Z\"/></svg><span>Bosses</span></button></div>",
+      "css": ".ds-toggle-group { display: inline-flex; align-items: center; gap: 6px; font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", sans-serif; } .ds-toggle-pill { display: inline-flex; align-items: center; gap: 4px; padding: 5px 9px; border-radius: 9999px; border: none; background: rgba(0, 0, 0, 0.09); color: rgba(0, 0, 0, 0.85); font-size: 10px; font-weight: 600; line-height: 1.3; cursor: pointer; transition: background 0.14s ease, color 0.14s ease; } .ds-toggle-pill:hover { background: rgba(0, 0, 0, 0.14); } .ds-toggle-pill:focus-visible { outline: 2px solid #007aff; outline-offset: 2px; } .ds-toggle-pill:active { transform: scale(0.97); } .ds-toggle-pill-active { background: #ff383c; color: #ffffff; } .ds-toggle-pill-active:hover { background: #e62e32; } .ds-toggle-ico { width: 11px; height: 11px; }"
+    },
+    {
+      "name": "Proportional Extent Bar",
+      "kind": "custom",
+      "refersTo": "extent-bar",
+      "description": "Horizontal capsule distribution bar rendering calm architectural floor hues on Darkwater (Energy, Lab, Shrine) or enemy mix on single-floor maps.",
+      "html": "<div class=\"ds-extent\"><div class=\"ds-extent-track\" role=\"img\" aria-label=\"Energy 7, Lab 18, Shrine 1\"><span class=\"ds-extent-seg ds-seg-energy\" style=\"flex: 7\"></span><span class=\"ds-extent-seg ds-seg-lab\" style=\"flex: 18\"></span><span class=\"ds-extent-seg ds-seg-shrine\" style=\"flex: 1\"></span></div><div class=\"ds-extent-legend\"><span class=\"ds-extent-item\"><span class=\"ds-extent-dot ds-seg-energy\"></span>Energy 7</span><span class=\"ds-extent-item\"><span class=\"ds-extent-dot ds-seg-lab\"></span>Lab 18</span><span class=\"ds-extent-item\"><span class=\"ds-extent-dot ds-seg-shrine\"></span>Shrine 1</span></div></div>",
+      "css": ".ds-extent { display: flex; flex-direction: column; gap: 4px; width: 320px; font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", sans-serif; } .ds-extent-track { display: flex; gap: 3px; height: 6px; width: 100%; } .ds-extent-seg { border-radius: 9999px; min-width: 8px; } .ds-seg-energy { background: #0088ff; } .ds-seg-lab { background: #00c3d0; } .ds-seg-shrine { background: #6155f5; } .ds-extent-legend { display: flex; align-items: center; gap: 10px; font-size: 10px; font-weight: 500; font-variant-numeric: tabular-nums; color: rgba(0, 0, 0, 0.50); } .ds-extent-item { display: inline-flex; align-items: center; gap: 4px; } .ds-extent-dot { width: 6px; height: 6px; border-radius: 9999px; }"
+    },
+    {
+      "name": "Next Target Row",
+      "kind": "card",
+      "refersTo": "target-row-next",
+      "description": "Lifted semantic card highlighting the immediate next uncleared route stop alongside quiet hairline sibling rows and receded cleared stops.",
+      "html": "<div class=\"ds-target-list\"><button type=\"button\" class=\"ds-target-row ds-target-next\"><span class=\"ds-target-slot\"><span class=\"ds-diamond ds-bg-boss\"></span><span class=\"ds-slot-num\">1</span></span><span class=\"ds-target-copy\"><span class=\"ds-target-head\"><span class=\"ds-target-name\">Boss</span><span class=\"ds-next-badge ds-bg-boss\">Next</span></span><span class=\"ds-target-meta\">May drop to Elite</span></span></button><button type=\"button\" class=\"ds-target-row\"><span class=\"ds-target-slot\"><span class=\"ds-circle ds-bg-elite\"></span><span class=\"ds-slot-num\">2</span></span><span class=\"ds-target-copy\"><span class=\"ds-target-head\"><span class=\"ds-target-name\">Elite</span></span><span class=\"ds-target-meta\">Floor F1 · May become Boss</span></span></button><div class=\"ds-row-divider\"></div><button type=\"button\" class=\"ds-target-row ds-target-cleared\"><span class=\"ds-target-slot\"><span class=\"ds-circle ds-bg-cleared\"></span><svg class=\"ds-slot-check\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M2.2 6.3 4.8 9l5-6\"/></svg></span><span class=\"ds-target-copy\"><span class=\"ds-target-head\"><span class=\"ds-target-name ds-strike\">Elite</span></span></span></button></div>",
+      "css": ".ds-target-list { display: flex; flex-direction: column; width: 320px; font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", sans-serif; } .ds-target-row { display: flex; align-items: center; gap: 10px; width: 100%; padding: 7px 10px; border: 1px solid transparent; border-radius: 12px; background: transparent; color: rgba(0, 0, 0, 0.85); cursor: pointer; text-align: left; } .ds-target-row:hover { background: rgba(0, 0, 0, 0.04); } .ds-target-row:focus-visible { outline: 2px solid #007aff; outline-offset: 1px; } .ds-target-row:active { transform: scale(0.99); } .ds-target-next { padding: 9px 10px; margin: 3px 0; background: rgba(255, 56, 60, 0.11); border-color: rgba(255, 56, 60, 0.45); } .ds-target-next:hover { background: rgba(255, 56, 60, 0.16); } .ds-target-cleared { opacity: 0.48; color: rgba(0, 0, 0, 0.50); } .ds-target-slot { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; flex-shrink: 0; } .ds-diamond { position: absolute; width: 20px; height: 20px; border-radius: 6px; transform: rotate(45deg); } .ds-circle { position: absolute; width: 24px; height: 24px; border-radius: 9999px; } .ds-bg-boss { background: #ff383c; } .ds-bg-elite { background: #ff8d28; } .ds-bg-cleared { background: #34c759; } .ds-slot-num { position: relative; font-family: \"SF Pro Rounded\", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11px; font-weight: 700; color: #ffffff; } .ds-slot-check { position: relative; width: 11px; height: 11px; color: #ffffff; } .ds-target-copy { display: flex; flex-direction: column; gap: 1.5px; } .ds-target-head { display: inline-flex; align-items: center; gap: 6px; } .ds-target-name { font-size: 13px; font-weight: 500; line-height: 1.3; } .ds-target-next .ds-target-name { font-weight: 600; } .ds-strike { text-decoration: line-through; } .ds-next-badge { padding: 1.5px 6px; border-radius: 9999px; font-size: 10px; font-weight: 600; color: #ffffff; line-height: 1.2; } .ds-target-meta { font-size: 10px; color: rgba(0, 0, 0, 0.50); line-height: 1.3; } .ds-row-divider { height: 1px; margin-left: 42px; background: rgba(0, 0, 0, 0.08); }"
+    },
+    {
+      "name": "Footer Action & Isolated Reset Bar",
+      "kind": "button",
+      "refersTo": "footer-destructive",
+      "description": "Divider-separated HUD footer isolating frequent click-through Lock HUD on the left from solid destructive Reset Run on the right.",
+      "html": "<div class=\"ds-footer\"><div class=\"ds-footer-rule\"></div><div class=\"ds-footer-bar\"><button type=\"button\" class=\"ds-footer-btn ds-footer-lock\"><svg class=\"ds-footer-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M5.5 7V5a2.5 2.5 0 0 1 4.9-.7l1.3-.4A3.8 3.8 0 0 0 4.2 5v2H3.5A1.5 1.5 0 0 0 2 8.5v4A1.5 1.5 0 0 0 3.5 14h9a1.5 1.5 0 0 0 1.5-1.5v-4A1.5 1.5 0 0 0 12.5 7h-7Z\"/></svg><span>Lock HUD</span></button><button type=\"button\" class=\"ds-footer-btn ds-footer-reset\"><svg class=\"ds-footer-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M3.2 8a4.8 4.8 0 1 0 1.4-3.4L2.5 6.7m0-3v3h3\"/></svg><span>Reset Run</span></button></div></div>",
+      "css": ".ds-footer { display: flex; flex-direction: column; gap: 8px; width: 320px; font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", sans-serif; } .ds-footer-rule { height: 1px; background: rgba(0, 0, 0, 0.10); } .ds-footer-bar { display: flex; align-items: center; justify-content: space-between; } .ds-footer-btn { display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 9999px; border: none; font-size: 10px; line-height: 1.3; cursor: pointer; transition: filter 0.14s ease, transform 0.12s ease; } .ds-footer-lock { background: rgba(0, 0, 0, 0.09); color: rgba(0, 0, 0, 0.85); font-weight: 500; } .ds-footer-reset { background: #ff383c; color: #ffffff; font-weight: 600; } .ds-footer-btn:hover { filter: brightness(0.95); } .ds-footer-btn:focus-visible { outline: 2px solid #007aff; outline-offset: 2px; } .ds-footer-btn:active { transform: scale(0.97); } .ds-footer-btn:disabled { background: rgba(0, 0, 0, 0.08); color: rgba(0, 0, 0, 0.50); opacity: 0.65; cursor: default; } .ds-footer-ico { width: 11px; height: 11px; }"
+    },
+    {
+      "name": "Map Target Pin & Metadata Pill",
+      "kind": "custom",
+      "refersTo": "pin-boss",
+      "description": "Geometry-coded map markers (45-degree rounded-diamond Boss, circular Elite, dashed conditional collar, dimmed green checkmark) with white-cased 11pt metadata pills.",
+      "html": "<div class=\"ds-pin-showcase\"><div class=\"ds-pin-wrap\"><span class=\"ds-pin-diamond ds-pin-boss\"><span>4</span></span><span class=\"ds-map-tag ds-tag-boss\">↓E</span></div><div class=\"ds-pin-wrap\"><span class=\"ds-pin-circle ds-pin-elite ds-pin-cond\"><span>14</span></span><span class=\"ds-map-tag ds-tag-elite\">F1 ↑B ?</span></div><div class=\"ds-pin-wrap\"><span class=\"ds-pin-circle ds-pin-cleared\"><svg class=\"ds-pin-check\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M2.2 6.3 4.8 9l5-6\"/></svg></span></div></div>",
+      "css": ".ds-pin-showcase { display: inline-flex; align-items: flex-start; gap: 18px; padding: 10px 14px; background: #d6d8dc; border-radius: 10px; font-family: \"SF Pro Rounded\", -apple-system, BlinkMacSystemFont, sans-serif; } .ds-pin-wrap { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; } .ds-pin-diamond { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 4.5px; transform: rotate(45deg); border: 2.3px solid #ffffff; box-shadow: 0 2px 3.5px rgba(0, 0, 0, 0.28); color: #ffffff; font-size: 12px; font-weight: 700; } .ds-pin-diamond > span { transform: rotate(-45deg); } .ds-pin-boss { background: #ff383c; } .ds-pin-circle { display: inline-flex; align-items: center; justify-content: center; width: 23px; height: 23px; border-radius: 9999px; border: 2.3px solid #ffffff; box-shadow: 0 2px 3.5px rgba(0, 0, 0, 0.28); color: #ffffff; font-size: 10.5px; font-weight: 700; } .ds-pin-elite { background: #ff8d28; } .ds-pin-cond { border-style: dashed; } .ds-pin-cleared { width: 19px; height: 19px; background: #34c759; opacity: 0.42; } .ds-pin-check { width: 10.5px; height: 10.5px; } .ds-map-tag { padding: 1.5px 5px; border-radius: 5.5px; background: rgba(255, 255, 255, 0.94); color: #14171c; font-size: 11px; font-weight: 600; line-height: 1.15; border: 1px solid transparent; box-shadow: 0 1px 2.5px rgba(0, 0, 0, 0.18); white-space: nowrap; } .ds-tag-boss { border-color: rgba(255, 56, 60, 0.60); } .ds-tag-elite { border-color: rgba(255, 141, 40, 0.60); }"
+    },
+    {
+      "name": "Menu Bar Category Filter Pill",
+      "kind": "chip",
+      "refersTo": "category-filter-pill",
+      "description": "Adaptive-grid capsule toggles inside MenuBarPopoverView for individual Boss, C-Boss, Special, Elite, and C-Elite filtering.",
+      "html": "<div class=\"ds-cat-grid\"><button type=\"button\" class=\"ds-cat-pill ds-cat-boss\" aria-pressed=\"true\"><svg class=\"ds-cat-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M2 12.5h12v1.5H2v-1.5Zm.5-1.5L1.2 4.8l3.5 2.4L8 2.5l3.3 4.7 3.5-2.4-1.3 6.2h-11Z\"/></svg><span>Boss</span></button><button type=\"button\" class=\"ds-cat-pill ds-cat-cboss\" aria-pressed=\"true\"><svg class=\"ds-cat-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M9.2 1.5 3.5 9h4.1l-.8 5.5L12.5 7H8.4l.8-5.5Z\"/></svg><span>C-Boss</span></button><button type=\"button\" class=\"ds-cat-pill ds-cat-special\" aria-pressed=\"true\"><svg class=\"ds-cat-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"m8 1.5 2 4.1 4.5.7-3.3 3.2.8 4.5L8 11.8 4 14l.8-4.5-3.3-3.2 4.5-.7 2-4.1Z\"/></svg><span>Special</span></button><button type=\"button\" class=\"ds-cat-pill ds-cat-off\" aria-pressed=\"false\"><svg class=\"ds-cat-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M8.3 1.5c.8 2.4 3.4 3.5 3.4 6.7a4.2 4.2 0 0 1-8.4 0c0-1.9 1.1-3.3 2.1-4.3-.1 1.2.4 2 1.2 2.2-.2-1.7.6-3.3 1.7-4.6Z\"/></svg><span>Elite</span></button></div>",
+      "css": ".ds-cat-grid { display: grid; grid-template-columns: repeat(3, minmax(84px, 1fr)); gap: 6px; width: 316px; font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", sans-serif; } .ds-cat-pill { display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding: 5px 6px; border-radius: 9999px; border: 1px solid transparent; font-size: 10px; font-weight: 500; line-height: 1.3; cursor: pointer; transition: filter 0.14s ease, transform 0.12s ease; } .ds-cat-pill:hover { filter: brightness(0.96); } .ds-cat-pill:focus-visible { outline: 2px solid #007aff; outline-offset: 2px; } .ds-cat-pill:active { transform: scale(0.97); } .ds-cat-boss { background: rgba(255, 56, 60, 0.14); border-color: rgba(255, 56, 60, 0.30); color: rgba(0, 0, 0, 0.85); } .ds-cat-boss .ds-cat-ico { color: #ff383c; } .ds-cat-cboss { background: rgba(0, 192, 232, 0.14); border-color: rgba(0, 192, 232, 0.30); color: rgba(0, 0, 0, 0.85); } .ds-cat-cboss .ds-cat-ico { color: #00c0e8; } .ds-cat-special { background: rgba(92, 107, 130, 0.14); border-color: rgba(92, 107, 130, 0.30); color: rgba(0, 0, 0, 0.85); } .ds-cat-special .ds-cat-ico { color: #5c6b82; } .ds-cat-off { background: rgba(0, 0, 0, 0.05); border-color: rgba(0, 0, 0, 0.035); color: rgba(0, 0, 0, 0.50); opacity: 0.58; } .ds-cat-ico { width: 10px; height: 10px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Liquid Glass Cartographer",
+    "overview": "ZZZ Enigma Router replaces dark neon gaming HUD conventions with a first-party macOS 26+ Liquid Glass cartographic utility. When a controller player opens the Enigma map inside PlayCover Zenless Zone Zero, a click-through vector overlay projects white-cased sweep routes and shape-coded target pins directly over the light-gray floorplan while a single-sheet Liquid Glass companion HUD blooms beside the viewport. When the map closes, every surface disappears in 140 ms so combat remains unobstructed.\n\nEvery visual decision favors two-second legibility at controller distance over ornamental chrome. The system relies strictly on native Apple frameworks—`NSGlassEffectView` and SwiftUI `.glassEffect` on macOS 26+, automatic `NSVisualEffectView` / `.regularMaterial` fallback on macOS 14–15, opaque `NSColor.windowBackgroundColor` under Reduce Transparency, SF Pro and SF Pro Rounded tabular numerals, SF Symbols, and semantic Apple system colors. Decorative gradients, glass-on-glass nesting, dark gaming borders, raw Unicode icon glyphs, and duplicate text labels are explicitly rejected.",
+    "keyCharacteristics": [
+      "Native macOS 26+ Liquid Glass chrome (`NSGlassEffectView`, `.glassEffect`, `.buttonStyle(.glass)`) with automatic macOS 14–15 material and Reduced Transparency fallbacks.",
+      "Zero CSS or SwiftUI gradients anywhere; hierarchy is carried purely by flat semantic system colors, translucent tints, white map casings, and shape geometry.",
+      "Geometry-independent combat coding: rounded diamonds for Bosses, circles for Elites, dashed collars for conditional RNG spawns, and dimmed checkmark tokens for cleared stops.",
+      "Tabular SF Pro Rounded numerals and de-conflicted vector map annotations engineered for 2–4 second mid-run glances.",
+      "Non-activating, click-through overlay architecture with 160 ms fade-in, 140 ms fade-out, and instant Reduce Motion cutover."
+    ],
+    "rules": [
+      {
+        "name": "The Zero-Gradient Semantic Rule",
+        "body": "Every surface in the app uses native macOS Liquid Glass (or its flat material/opaque fallback) combined with flat semantic Apple system colors—never `LinearGradient`, `RadialGradient`, `AngularGradient`, or `MeshGradient`. Enemy threat hues (`boss-crimson`, `cacophony-cyan`, `special-slate`, `elite-amber`, `cacophony-teal`) remain strictly disjoint from multi-floor architectural hues (`floor-energy-blue`, `floor-lab-teal`, `floor-shrine-indigo`) so Darkwater floor splits are never misread as Boss or Elite ratios.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single-Source Label Rule",
+        "body": "Shape and color already communicate Boss versus Elite; map metadata pills (`nonRedundantTag`) and target list rows (`rowMetadata`) never repeat \"Boss\" or \"Elite\" in secondary badges, displaying only additive distinctions (`Cacophony`, `Special`, floor `F1`–`F3`/`B1`, modifier `↑B`/`↓E`, and conditional `?`).",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Glance Rule",
+        "body": "Every dynamic numeric readout—summary tile counts, lock pill tallies, lock confidence, cleared ratio, alignment latency, and opacity percentage—uses `.monospacedDigit()` (`tnum`) so sub-50 ms live updates never cause horizontal text jitter, while on-map metadata pills maintain an `11pt` minimum size floor.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single-Sheet Glass Rule",
+        "body": "Never nest Liquid Glass on top of Liquid Glass. `DockedHUDPanel` carries one root `NSGlassEffectView` sheet (`22px` continuous corners); every interior tile, well, row, and footer pill uses flat tinted fills and `0.75px–1px` hairlines so specular refraction stays calm and legible.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Geometry-First State Rule",
+        "body": "Enemy hierarchy and spawn state never depend on hue alone: Bosses are 45°-rotated rounded diamonds, Elites are circles, conditional RNG spawns carry a dashed `2.3pt` white collar (`[4, 2.5]`), cleared stops shrink and swap their order numeral for a white SF Symbol `checkmark` at `42%–48%` opacity, and displaced multi-floor pins draw a white-cased leader stem back to their true anchor dot.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do back floating panels with a single native macOS 26+ `NSGlassEffectView` (`22px` continuous radius), falling back automatically to `NSVisualEffectView(.hudWindow)` on macOS 14–15 and opaque `NSColor.windowBackgroundColor` when Reduce Transparency is enabled.",
+      "Do encode every Boss vs Elite and spawn-state difference with geometry as well as color (45° rounded diamonds for Bosses, circles for Elites, `[4, 2.5]` dashed white collars for conditional spawns, and dimmed `checkmark` badges for cleared stops).",
+      "Do use `.monospacedDigit()` (`tnum`) on SF Pro Rounded and SF Pro numeric readouts so live OCR and alignment telemetry never shift horizontally.",
+      "Do case every map-overlay vector stroke in white (`6.0pt` under `3.0pt` routes, `4.2pt` under `2.2pt` chevrons and focus rings, `2.3pt` pin collars) and back the Dark Mode `lockStatusPill` with `rgba(20, 23, 31, 0.68)` so elements stay legible over ZZZ's light-gray floorplan.",
+      "Do isolate destructive `Reset Run` on the trailing side of the footer bar behind a `Divider()`, rendering solid `destructive-red` with white `#ffffff` ink when clears exist and keeping it disabled at `65%` opacity on `primary 8%` fill when empty.",
+      "Do honor `accessibilityDisplayShouldReduceMotion` with instant `0ms` show/hide cutovers instead of the `160ms` / `140ms` fade animations."
+    ],
+    "donts": [
+      "Don't introduce CSS or SwiftUI gradients (`LinearGradient`, `RadialGradient`, `AngularGradient`, `MeshGradient`) on any surface, card, pill, or route line.",
+      "Don't nest `.nativeGlass(...)` surfaces inside `DockedHUDPanel` or other glass containers; keep inner HUD controls as flat semantic tints (`11%–24%`) with `0.75pt–1pt` hairline borders.",
+      "Don't duplicate category names in map tags or list rows when shape and color already convey Boss vs Elite.",
+      "Don't reuse Boss crimson (`#ff383c`) or Elite amber (`#ff8d28`) for multi-floor zone bars; keep floor zones in distinct architectural blues, teals, and indigo (`#0088ff`, `#00c3d0`, `#6155f5`).",
+      "Don't use raw Unicode dots, emoji, or custom icon packs where native SF Symbols exist (`scope`, `viewfinder.circle.fill`, `crown.fill`, `bolt.fill`, `star.fill`, `flame.fill`, `wind`, `checkmark`).",
+      "Don't allow live map metadata pills to drop below the `11pt` font floor or overlap neighboring pins and bottom-left controller prompts (`145×96px` keep-out box)."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "3972692f72e4424dfc96b4e01bda44c6dbbc5c5ebe25ff4a4db1f7e24658eb69"
+  }
+}

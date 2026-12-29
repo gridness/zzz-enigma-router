@@ -1,0 +1,12 @@
+.build/
+.swiftpm/
+build/
+*.xcodeproj
+*.xcworkspace
+.DS_Store
+DerivedData/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/reference/
+.impeccable/questions/
+.impeccable/config.local.json
